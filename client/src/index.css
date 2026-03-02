@@ -1,0 +1,12 @@
+@import "tailwindcss";
+body {
+  @apply bg-darkBg text-textLight;
+  font-family: 'Poppins', sans-serif;
+}
+:root {
+  --blood-red: #8B0000;
+  --neon-red: #FF1E1E;
+  --dark-bg: #0B0B0B;
+  --card-bg: #111111;
+  --text-light: #EAEAEA;
+}
